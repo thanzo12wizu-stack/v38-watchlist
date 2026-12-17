@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "asof": "2026-12-15",
+  "asof": "2026-12-16",
   "source": "command-center.rs_pool",
   "mapping": {
     "short": {
@@ -17,7 +17,7 @@
     }
   },
   "leadership_market": {
-    "asof": "2026-12-15"
+    "asof": "2026-12-16"
   },
   "rankings": {
     "short": {
@@ -25,64 +25,64 @@
       "metric": "rs63",
       "rows": [
         {
-          "ticker": "XERS",
+          "ticker": "TLS",
           "rank": 1,
           "value": 100.0
         },
         {
-          "ticker": "TLS",
+          "ticker": "XERS",
           "rank": 2,
-          "value": 99.955217
-        },
-        {
-          "ticker": "BMBL",
-          "rank": 3,
-          "value": 99.910434
+          "value": 99.955496
         },
         {
           "ticker": "NTSK",
+          "rank": 3,
+          "value": 99.910992
+        },
+        {
+          "ticker": "BMBL",
           "rank": 4,
-          "value": 99.865652
+          "value": 99.866489
         },
         {
           "ticker": "BRBR",
           "rank": 5,
-          "value": 99.820869
-        },
-        {
-          "ticker": "SG",
-          "rank": 6,
-          "value": 99.776086
-        },
-        {
-          "ticker": "BRZE",
-          "rank": 7,
-          "value": 99.731303
+          "value": 99.821985
         },
         {
           "ticker": "SGRY",
-          "rank": 8,
-          "value": 99.68652
+          "rank": 6,
+          "value": 99.777481
         },
         {
-          "ticker": "GDYN",
+          "ticker": "JLHL",
+          "rank": 7,
+          "value": 99.732977
+        },
+        {
+          "ticker": "BRZE",
+          "rank": 8,
+          "value": 99.688474
+        },
+        {
+          "ticker": "SG",
           "rank": 9,
-          "value": 99.641738
+          "value": 99.64397
         },
         {
           "ticker": "VRDN",
           "rank": 10,
-          "value": 99.596955
-        },
-        {
-          "ticker": "JLHL",
-          "rank": 11,
-          "value": 99.552172
+          "value": 99.599466
         },
         {
           "ticker": "UPBD",
+          "rank": 11,
+          "value": 99.554962
+        },
+        {
+          "ticker": "GDYN",
           "rank": 12,
-          "value": 99.507389
+          "value": 99.510458
         }
       ]
     },
@@ -96,59 +96,59 @@
           "value": 100.0
         },
         {
-          "ticker": "MRNA",
-          "rank": 2,
-          "value": 99.954995
-        },
-        {
           "ticker": "NTSK",
-          "rank": 3,
-          "value": 99.909991
+          "rank": 2,
+          "value": 99.955277
         },
         {
           "ticker": "CDNA",
+          "rank": 3,
+          "value": 99.910555
+        },
+        {
+          "ticker": "MRNA",
           "rank": 4,
-          "value": 99.864986
+          "value": 99.865832
         },
         {
           "ticker": "XNCR",
           "rank": 5,
-          "value": 99.819982
+          "value": 99.821109
         },
         {
           "ticker": "SLN",
           "rank": 6,
-          "value": 99.774977
+          "value": 99.776386
         },
         {
           "ticker": "XERS",
           "rank": 7,
-          "value": 99.729973
+          "value": 99.731664
         },
         {
           "ticker": "AMPL",
           "rank": 8,
-          "value": 99.684968
-        },
-        {
-          "ticker": "VIA",
-          "rank": 9,
-          "value": 99.639964
+          "value": 99.686941
         },
         {
           "ticker": "RPD",
+          "rank": 9,
+          "value": 99.642218
+        },
+        {
+          "ticker": "VIA",
           "rank": 10,
-          "value": 99.594959
+          "value": 99.597496
+        },
+        {
+          "ticker": "APPN",
+          "rank": 11,
+          "value": 99.552773
         },
         {
           "ticker": "LIFE",
-          "rank": 11,
-          "value": 99.549955
-        },
-        {
-          "ticker": "VRDN",
           "rank": 12,
-          "value": 99.50495
+          "value": 99.50805
         }
       ]
     },
@@ -164,313 +164,321 @@
         {
           "ticker": "CDNA",
           "rank": 2,
-          "value": 99.954421
-        },
-        {
-          "ticker": "MRNA",
-          "rank": 3,
-          "value": 99.908842
+          "value": 99.95471
         },
         {
           "ticker": "RCEL",
-          "rank": 4,
-          "value": 99.863263
+          "rank": 3,
+          "value": 99.90942
         },
         {
           "ticker": "PAYS",
+          "rank": 4,
+          "value": 99.86413
+        },
+        {
+          "ticker": "MRNA",
           "rank": 5,
-          "value": 99.817685
+          "value": 99.818841
         },
         {
-          "ticker": "XERS",
+          "ticker": "TXG",
           "rank": 6,
-          "value": 99.772106
-        },
-        {
-          "ticker": "NTSK",
-          "rank": 7,
-          "value": 99.726527
-        },
-        {
-          "ticker": "ETON",
-          "rank": 8,
-          "value": 99.680948
+          "value": 99.773551
         },
         {
           "ticker": "LIFE",
+          "rank": 7,
+          "value": 99.728261
+        },
+        {
+          "ticker": "NTSK",
+          "rank": 8,
+          "value": 99.682971
+        },
+        {
+          "ticker": "XERS",
           "rank": 9,
-          "value": 99.635369
+          "value": 99.637681
         },
         {
           "ticker": "NAVN",
           "rank": 10,
-          "value": 99.58979
+          "value": 99.592391
         },
         {
-          "ticker": "TOP",
+          "ticker": "ETON",
           "rank": 11,
-          "value": 99.544211
+          "value": 99.547101
         },
         {
-          "ticker": "TXG",
+          "ticker": "BB",
           "rank": 12,
-          "value": 99.498633
+          "value": 99.501812
         }
       ]
     }
   },
   "leaders": [
     {
-      "symbol": "XERS",
-      "ticker": "XERS",
-      "role": "DASHBOARD_RS",
-      "rank_rs63": 1,
-      "rs63": 100.0,
-      "rs126": 99.729973,
-      "rs189": 99.772106,
-      "rank_rs126": 7,
-      "rank_rs189": 6
-    },
-    {
       "symbol": "TLS",
       "ticker": "TLS",
       "role": "DASHBOARD_RS",
-      "rank_rs63": 2,
-      "rs63": 99.955217,
-      "rs126": 99.279928,
-      "rs189": 98.906108
+      "rank_rs63": 1,
+      "rs63": 100.0,
+      "rs126": 99.463327,
+      "rs189": 98.777174
     },
     {
-      "symbol": "BMBL",
-      "ticker": "BMBL",
+      "symbol": "XERS",
+      "ticker": "XERS",
       "role": "DASHBOARD_RS",
-      "rank_rs63": 3,
-      "rs63": 99.910434,
-      "rs126": 98.424842,
-      "rs189": 87.602552
+      "rank_rs63": 2,
+      "rs63": 99.955496,
+      "rs126": 99.731664,
+      "rs189": 99.637681,
+      "rank_rs126": 7,
+      "rank_rs189": 9
     },
     {
       "symbol": "NTSK",
       "ticker": "NTSK",
       "role": "DASHBOARD_RS",
+      "rank_rs63": 3,
+      "rs63": 99.910992,
+      "rs126": 99.955277,
+      "rs189": 99.682971,
+      "rank_rs126": 2,
+      "rank_rs189": 8
+    },
+    {
+      "symbol": "BMBL",
+      "ticker": "BMBL",
+      "role": "DASHBOARD_RS",
       "rank_rs63": 4,
-      "rs63": 99.865652,
-      "rs126": 99.909991,
-      "rs189": 99.726527,
-      "rank_rs126": 3,
-      "rank_rs189": 7
+      "rs63": 99.866489,
+      "rs126": 98.568873,
+      "rs189": 90.307971
     },
     {
       "symbol": "BRBR",
       "ticker": "BRBR",
       "role": "DASHBOARD_RS",
       "rank_rs63": 5,
-      "rs63": 99.820869,
-      "rs126": 98.649865,
-      "rs189": 41.431176
-    },
-    {
-      "symbol": "SG",
-      "ticker": "SG",
-      "role": "DASHBOARD_RS",
-      "rank_rs63": 6,
-      "rs63": 99.776086,
-      "rs126": 92.259226,
-      "rs189": 97.675479
-    },
-    {
-      "symbol": "BRZE",
-      "ticker": "BRZE",
-      "role": "DASHBOARD_RS",
-      "rank_rs63": 7,
-      "rs63": 99.731303,
-      "rs126": 99.189919,
-      "rs189": 98.222425
+      "rs63": 99.821985,
+      "rs126": 98.345259,
+      "rs189": 47.373188
     },
     {
       "symbol": "SGRY",
       "ticker": "SGRY",
       "role": "DASHBOARD_RS",
-      "rank_rs63": 8,
-      "rs63": 99.68652,
-      "rs126": 96.669667,
-      "rs189": 96.171376
+      "rank_rs63": 6,
+      "rs63": 99.777481,
+      "rs126": 97.271914,
+      "rs189": 96.014493
     },
     {
-      "symbol": "GDYN",
-      "ticker": "GDYN",
+      "symbol": "JLHL",
+      "ticker": "JLHL",
+      "role": "DASHBOARD_RS",
+      "rank_rs63": 7,
+      "rs63": 99.732977,
+      "rs126": 0.581395,
+      "rs189": 93.976449
+    },
+    {
+      "symbol": "BRZE",
+      "ticker": "BRZE",
+      "role": "DASHBOARD_RS",
+      "rank_rs63": 8,
+      "rs63": 99.688474,
+      "rs126": 99.239714,
+      "rs189": 98.188406
+    },
+    {
+      "symbol": "SG",
+      "ticker": "SG",
       "role": "DASHBOARD_RS",
       "rank_rs63": 9,
-      "rs63": 99.641738,
-      "rs126": 99.324932,
-      "rs189": 97.903373
+      "rs63": 99.64397,
+      "rs126": 93.112701,
+      "rs189": 97.237319
     },
     {
       "symbol": "VRDN",
       "ticker": "VRDN",
       "role": "DASHBOARD_RS",
       "rank_rs63": 10,
-      "rs63": 99.596955,
-      "rs126": 99.50495,
-      "rs189": 85.642662,
-      "rank_rs126": 12
-    },
-    {
-      "symbol": "JLHL",
-      "ticker": "JLHL",
-      "role": "DASHBOARD_RS",
-      "rank_rs63": 11,
-      "rs63": 99.552172,
-      "rs126": 2.70027,
-      "rs189": 92.889699
+      "rs63": 99.599466,
+      "rs126": 99.373882,
+      "rs189": 86.141304
     },
     {
       "symbol": "UPBD",
       "ticker": "UPBD",
       "role": "DASHBOARD_RS",
+      "rank_rs63": 11,
+      "rs63": 99.554962,
+      "rs126": 97.450805,
+      "rs189": 94.701087
+    },
+    {
+      "symbol": "GDYN",
+      "ticker": "GDYN",
+      "role": "DASHBOARD_RS",
       "rank_rs63": 12,
-      "rs63": 99.507389,
-      "rs126": 96.444644,
-      "rs189": 94.43938
+      "rs63": 99.510458,
+      "rs126": 99.329159,
+      "rs189": 97.871377
     },
     {
       "symbol": "RCEL",
       "ticker": "RCEL",
       "role": "DASHBOARD_RS",
       "rank_rs126": 1,
-      "rs63": 99.417824,
+      "rs63": 99.287939,
       "rs126": 100.0,
-      "rs189": 99.863263,
-      "rank_rs189": 4
-    },
-    {
-      "symbol": "MRNA",
-      "ticker": "MRNA",
-      "role": "DASHBOARD_RS",
-      "rank_rs126": 2,
-      "rs63": 98.522167,
-      "rs126": 99.954995,
-      "rs189": 99.908842,
+      "rs189": 99.90942,
       "rank_rs189": 3
     },
     {
       "symbol": "CDNA",
       "ticker": "CDNA",
       "role": "DASHBOARD_RS",
-      "rank_rs126": 4,
-      "rs63": 98.88043,
-      "rs126": 99.864986,
-      "rs189": 99.954421,
+      "rank_rs126": 3,
+      "rs63": 99.154428,
+      "rs126": 99.910555,
+      "rs189": 99.95471,
       "rank_rs189": 2
+    },
+    {
+      "symbol": "MRNA",
+      "ticker": "MRNA",
+      "role": "DASHBOARD_RS",
+      "rank_rs126": 4,
+      "rs63": 97.151758,
+      "rs126": 99.865832,
+      "rs189": 99.818841,
+      "rank_rs189": 5
     },
     {
       "symbol": "XNCR",
       "ticker": "XNCR",
       "role": "DASHBOARD_RS",
       "rank_rs126": 5,
-      "rs63": 99.283475,
-      "rs126": 99.819982,
-      "rs189": 99.407475
+      "rs63": 98.887405,
+      "rs126": 99.821109,
+      "rs189": 99.456522
     },
     {
       "symbol": "SLN",
       "ticker": "SLN",
       "role": "DASHBOARD_RS",
       "rank_rs126": 6,
-      "rs63": 99.059561,
-      "rs126": 99.774977,
-      "rs189": 99.179581
+      "rs63": 98.842902,
+      "rs126": 99.776386,
+      "rs189": 99.184783
     },
     {
       "symbol": "AMPL",
       "ticker": "AMPL",
       "role": "DASHBOARD_RS",
       "rank_rs126": 8,
-      "rs63": 97.044335,
-      "rs126": 99.684968,
-      "rs189": 98.860529
-    },
-    {
-      "symbol": "VIA",
-      "ticker": "VIA",
-      "role": "DASHBOARD_RS",
-      "rank_rs126": 9,
-      "rs63": 98.208688,
-      "rs126": 99.639964,
-      "rs189": 98.951686
+      "rs63": 95.99466,
+      "rs126": 99.686941,
+      "rs189": 98.596014
     },
     {
       "symbol": "RPD",
       "ticker": "RPD",
       "role": "DASHBOARD_RS",
+      "rank_rs126": 9,
+      "rs63": 98.531375,
+      "rs126": 99.642218,
+      "rs189": 99.139493
+    },
+    {
+      "symbol": "VIA",
+      "ticker": "VIA",
+      "role": "DASHBOARD_RS",
       "rank_rs126": 10,
-      "rs63": 98.432602,
-      "rs126": 99.594959,
-      "rs189": 99.316317
+      "rs63": 96.795728,
+      "rs126": 99.597496,
+      "rs189": 98.913043
+    },
+    {
+      "symbol": "APPN",
+      "ticker": "APPN",
+      "role": "DASHBOARD_RS",
+      "rank_rs126": 11,
+      "rs63": 98.086337,
+      "rs126": 99.552773,
+      "rs189": 96.73913
     },
     {
       "symbol": "LIFE",
       "ticker": "LIFE",
       "role": "DASHBOARD_RS",
-      "rank_rs126": 11,
-      "rs63": 75.414241,
-      "rs126": 99.549955,
-      "rs189": 99.635369,
-      "rank_rs189": 9
+      "rank_rs126": 12,
+      "rs63": 82.554517,
+      "rs126": 99.50805,
+      "rs189": 99.728261,
+      "rank_rs189": 7
     },
     {
       "symbol": "AGL",
       "ticker": "AGL",
       "role": "DASHBOARD_RS",
       "rank_rs189": 1,
-      "rs63": 76.712942,
-      "rs126": 35.283528,
+      "rs63": 86.159324,
+      "rs126": 54.561717,
       "rs189": 100.0
     },
     {
       "symbol": "PAYS",
       "ticker": "PAYS",
       "role": "DASHBOARD_RS",
-      "rank_rs189": 5,
-      "rs63": 80.519481,
-      "rs126": 97.929793,
-      "rs189": 99.817685
+      "rank_rs189": 4,
+      "rs63": 80.863373,
+      "rs126": 97.898032,
+      "rs189": 99.86413
     },
     {
-      "symbol": "ETON",
-      "ticker": "ETON",
+      "symbol": "TXG",
+      "ticker": "TXG",
       "role": "DASHBOARD_RS",
-      "rank_rs189": 8,
-      "rs63": 89.923869,
-      "rs126": 99.009901,
-      "rs189": 99.680948
+      "rank_rs189": 6,
+      "rs63": 47.752559,
+      "rs126": 99.150268,
+      "rs189": 99.773551
     },
     {
       "symbol": "NAVN",
       "ticker": "NAVN",
       "role": "DASHBOARD_RS",
       "rank_rs189": 10,
-      "rs63": 97.268249,
-      "rs126": 96.354635,
-      "rs189": 99.58979
+      "rs63": 98.308856,
+      "rs126": 94.320215,
+      "rs189": 99.592391
     },
     {
-      "symbol": "TOP",
-      "ticker": "TOP",
+      "symbol": "ETON",
+      "ticker": "ETON",
       "role": "DASHBOARD_RS",
       "rank_rs189": 11,
-      "rs63": 62.606359,
-      "rs126": 99.369937,
-      "rs189": 99.544211
+      "rs63": 87.138407,
+      "rs126": 98.613596,
+      "rs189": 99.547101
     },
     {
-      "symbol": "TXG",
-      "ticker": "TXG",
+      "symbol": "BB",
+      "ticker": "BB",
       "role": "DASHBOARD_RS",
       "rank_rs189": 12,
-      "rs63": 28.347515,
-      "rs126": 98.19982,
-      "rs189": 99.498633
+      "rs63": 97.774811,
+      "rs126": 86.985689,
+      "rs189": 99.501812
     }
   ]
 }
